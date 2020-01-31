@@ -96,6 +96,8 @@ this way, when i want to know something i can just type 'tiling' in my terminal 
 [Link to the txt file](https://github.com/waltereikrem/tiling-sheet/blob/master/tiling-help.txt)
 
 ![sheet](https://i.imgur.com/1PJXB5y.png)
+
+also a  couple of shortcuts you might need. if you do super + f to make a window float. you can maximize with super+PgUp, and minimize with super+PgDn. and you can hold alt and left click anywhere on the window to move it around. and hold alt and right click to resize the window. my mostly i guess you would use the tiling rather than the floating
 ### Hope it helps
 
 Hope this helps you. Im not trash at english, but no professor. so it might be hiccups here and there. I really love how KDE and Kwin have evolved tho. this is my perfect setup. and makes me love linux so darn much. so i hope this works for you guys too. cheers!
