@@ -1,5 +1,5 @@
 # Guide to tiling with the KWin window manager
-
+![how it looks](https://i.redd.it/nv0wv5x5vzd41.png)
 ### Intro
 I will try my best to make this understandable for anyone. keep in mind my first language isnt english so there might be some wierd stuff lol. and also my neckbeard isnt at its most fluffy today. but i hope this helps or maybe guide you to something you will enjoy. im guessing the reason you are here is because you love tiling. but also maybe love some of the features of KDE plasma. if soo cool, me too! also you should maybe read the guide and steps before starting to see if maybe there is something you need to do before starting. 
 
